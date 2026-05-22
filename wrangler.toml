@@ -1,4 +1,4 @@
-name = "vnts-cf"
+name = "my-vnts-cf"
 main = "src/worker.js"
 compatibility_date = "2023-10-30"
   
